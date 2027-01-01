@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.2.1",
-  "latestBuildNumber": 6,
+  "latestVersion": "1.2.2",
+  "latestBuildNumber": 7,
   "minimumVersion": "1.0.0",
   "forceUpdate": false,
-  "releaseNotes": "Bug fixes and improvements.",
-  "androidDirectUrl": "https://github.com/Niteshsharma831/DocuMate-Releases/releases/download/v1.2.1/app-release.apk"
+  "releaseNotes": "Testing update notification.",
+  "androidDirectUrl": "https://github.com/Niteshsharma831/DocuMate-Releases/releases/download/v1.1.1/app-release.apk"
 }
