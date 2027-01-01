@@ -1,5 +1,6 @@
 {
-   "latestVersion": "1.2.0",
+  "latestVersion": "1.2.0",
+  "latestBuildNumber": 5,
   "minimumVersion": "1.0.0",
   "forceUpdate": false,
   "releaseNotes": "Redesigned app interface. Improved navigation and user experience. Updated About App section. UI improvements and minor fixes.",
